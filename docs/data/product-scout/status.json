@@ -1,8 +1,8 @@
 {
- "time": "2026-11-30T10:38:51Z",
+ "time": "2026-12-01T04:15:49Z",
  "ok": true,
- "message": "새 제품 아마존 16개, 테무 6개",
- "found": 22,
+ "message": "새 제품 아마존 1개, 테무 15개",
+ "found": 16,
  "ai": "실패 → 규칙으로 대체 (openai/gpt-4o-mini 응답 형식 이상 (text/plain): 'OK\\r\\n')",
  "quota": 404,
  "seconds": 3
