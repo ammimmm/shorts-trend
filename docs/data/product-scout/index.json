@@ -1,5 +1,23 @@
 [
  {
+  "file": "runs/20261209_1341.json",
+  "time": "2026-12-09T13:41:23Z",
+  "count": 3,
+  "new": 3,
+  "mode": "auto",
+  "site": "both",
+  "captured": 0,
+  "pool": 600,
+  "quota": 404,
+  "searched": [
+   "아마존: strange amazon products",
+   "아마존: amazon finds unboxing",
+   "테무: temu haul honest review",
+   "테무: temu product test"
+  ],
+  "ai": "실패 → 규칙으로 대체 (openai/gpt-4o-mini 응답 형식 이상 (text/plain): 'OK\\r\\n')"
+ },
+ {
   "file": "runs/20261209_0021.json",
   "time": "2026-12-09T00:21:08Z",
   "count": 21,
@@ -1058,24 +1076,6 @@
    "아마존: amazon product test",
    "테무: temu finds worth it",
    "테무: temu finds unboxing"
-  ],
-  "ai": "실패 → 규칙으로 대체 (openai/gpt-4o-mini 응답 형식 이상 (text/plain): 'OK\\r\\n')"
- },
- {
-  "file": "runs/20261106_0831.json",
-  "time": "2026-11-06T08:31:24Z",
-  "count": 3,
-  "new": 3,
-  "mode": "auto",
-  "site": "both",
-  "captured": 0,
-  "pool": 399,
-  "quota": 404,
-  "searched": [
-   "아마존: amazon finds review",
-   "아마존: amazon finds unboxing",
-   "테무: temu gadgets review",
-   "테무: temu product test"
   ],
   "ai": "실패 → 규칙으로 대체 (openai/gpt-4o-mini 응답 형식 이상 (text/plain): 'OK\\r\\n')"
  }
