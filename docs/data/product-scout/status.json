@@ -1,9 +1,9 @@
 {
- "time": "2026-12-19T17:56:06Z",
+ "time": "2026-12-20T07:07:02Z",
  "ok": true,
- "message": "새 제품 아마존 2개, 테무 5개",
- "found": 7,
+ "message": "새 제품 아마존 12개, 테무 5개",
+ "found": 17,
  "ai": "실패 → 규칙으로 대체 (openai/gpt-4o-mini 응답 형식 이상 (text/plain): 'OK\\r\\n')",
  "quota": 404,
- "seconds": 5
+ "seconds": 6
 }
